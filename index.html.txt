@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome to Shahinur Nil's Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      color: white;
+    }
+    .container {
+      margin-top: 15%;
+    }
+    h1 {
+      font-size: 48px;
+    }
+    p {
+      font-size: 20px;
+    }
+    .card {
+      background: rgba(0,0,0,0.3);
+      padding: 20px;
+      border-radius: 12px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🌐 Welcome to My Website</h1>
+      <p>This site is created by <b>Shahinur Nil</b></p>
+      <p>🚀 Hosted free on GitHub Pages</p>
+    </div>
+  </div>
+</body>
+</html>
